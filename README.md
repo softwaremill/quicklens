@@ -1,6 +1,6 @@
 ![Quicklens](https://github.com/softwaremill/quicklens/raw/master/banner.png)
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.softwaremill.quicklens/quicklens_2.13/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.softwaremill.quicklens/quicklens_2.13)
+[![Maven Central](https://maven-badges.sml.io/maven-central/com.softwaremill.quicklens/quicklens_2.13/badge.svg)](https://maven-badges.sml.io/maven-central/com.softwaremill.quicklens/quicklens_2.13)
 [![CI](https://github.com/softwaremill/quicklens/workflows/CI/badge.svg)](https://github.com/softwaremill/quicklens/actions?query=workflow%3A%22CI%22)
 
 **Modify deeply nested fields in case classes:**
